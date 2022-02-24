@@ -1,0 +1,9 @@
+
+- 이메일 (Email): iamjjintta@gmail.com
+- [티스토리 (Tistory)](https://iamjjintta.tistory.com/)
+- [페이스북 (Facebook)](https://www.facebook.com/iamjjintta/)
+- [페이스북 페이지 (Facebook page)](https://www.facebook.com/CommonLoser/)
+- [인스타그램 (Instagram)](https://www.instagram.com/iamjjintta/)
+- [트위터 (Twitter)](https://twitter.com/iam_jjintta/)
+- [유튜브 (YouTube)](https://www.youtube.com/channel/UChtDaJWzbZwZKWrdhaqhIGg)
+- [디스코드 채팅서버 (Discord Chatting-Server)](https://discord.com/invite/kwRhwXPb7u)
