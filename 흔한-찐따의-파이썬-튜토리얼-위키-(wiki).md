@@ -1,5 +1,5 @@
 <div align='center'>
-  <a href='https://github.com/iam-jjintta'>
+  <a href='https://github.com/iam-jjintta/python-tutorial'>
     <img alt='python' src="https://raw.githubusercontent.com/iam-jjintta/python-tutorial/main/image/python.png">
   </a>
 </div>
