@@ -5,5 +5,6 @@
 - [페이스북 페이지 (Facebook page)](https://www.facebook.com/CommonLoser/)
 - [인스타그램 (Instagram)](https://www.instagram.com/iamjjintta/)
 - [트위터 (Twitter)](https://twitter.com/iam_jjintta/)
-- [유튜브 (YouTube)](https://www.youtube.com/channel/UChtDaJWzbZwZKWrdhaqhIGg)
+- [유튜브 (YouTube)](https://www.youtube.com/channel/UChtDaJWzbZwZKWrdhaqhIGg/)
+- [트위치 (Twitch)](https://www.twitch.tv/iamjjintta/)
 - [디스코드 채팅서버 (Discord Chatting-Server)](https://discord.com/invite/kwRhwXPb7u)
