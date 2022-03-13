@@ -7,5 +7,4 @@
 - [트위터 (Twitter)](https://twitter.com/iam_jjintta/)
 - [유튜브 (YouTube)](https://www.youtube.com/channel/UChtDaJWzbZwZKWrdhaqhIGg/)
 - [트위치 (Twitch)](https://www.twitch.tv/iamjjintta/)
-- [디스코드 채팅서버 (Discord Chatting-Server)](https://discord.com/invite/kwRhwXPb7u)
 - [흔한 찐따의 디시인사이드 갤로그 (Dcinside Gallog)](https://gallog.dcinside.com/iamjjintta)
