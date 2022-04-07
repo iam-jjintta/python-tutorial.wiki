@@ -20,7 +20,7 @@
 ## [1. 파이썬 시작하기](https://github.com/iam-jjintta/python-tutorial/wiki/1.-%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
 
 ## 2. 파이썬 기본 문법
-1. [1일차 - 파이썬 시작하기](https://github.com/iam-jjintta/python-tutorial/wiki/2.01.-%EB%82%B4%EC%9A%A9%EC%A0%95%EB%A6%AC:--1%EC%9D%BC%EC%B0%A8)
+1. [1일차 - 파이썬의 문법과 기본 타입](https://github.com/iam-jjintta/python-tutorial/wiki/2.01.-%EB%82%B4%EC%9A%A9%EC%A0%95%EB%A6%AC:--1%EC%9D%BC%EC%B0%A8)
 2. [2일차 - 컨테이너 타입](https://github.com/iam-jjintta/python-tutorial/wiki/2.02.-%EB%82%B4%EC%9A%A9%EC%A0%95%EB%A6%AC:-2%EC%9D%BC%EC%B0%A8)
 3. [3일차 - 조건문](https://github.com/iam-jjintta/python-tutorial/wiki/2.03.-%EB%82%B4%EC%9A%A9%EC%A0%95%EB%A6%AC:-3%EC%9D%BC%EC%B0%A8)
 4. [4일차 - 반복문](https://github.com/iam-jjintta/python-tutorial/wiki/2.04.-%EB%82%B4%EC%9A%A9%EC%A0%95%EB%A6%AC:-4%EC%9D%BC%EC%B0%A8)
