@@ -1,4 +1,6 @@
+## [목차 (Table of Contents)](https://github.com/iam-jjintta/python-tutorial/wiki#%EB%AA%A9%EC%B0%A8-table-of-contents)
 
+## 흔한 찐따의 SNS
 - 이메일 (Email): iamjjintta@gmail.com
 - [티스토리 (Tistory)](https://iamjjintta.tistory.com/)
 - [페이스북 (Facebook)](https://www.facebook.com/iamjjintta/)
