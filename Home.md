@@ -42,6 +42,7 @@
 20. [23일차 - JSON](https://github.com/iam-jjintta/python-tutorial/wiki/2.20.-%EB%82%B4%EC%9A%A9%EC%A0%95%EB%A6%AC:--23%EC%9D%BC%EC%B0%A8)
 21. [24일차 - 단위 테스트](https://github.com/iam-jjintta/python-tutorial/wiki/2.21.-%EB%82%B4%EC%9A%A9%EC%A0%95%EB%A6%AC:-24%EC%9D%BC%EC%B0%A8)
 22. [25일차 - 플라스크 프레임워크](https://github.com/iam-jjintta/python-tutorial/wiki/2.22.-%EB%82%B4%EC%9A%A9%EC%A0%95%EB%A6%AC:-25%EC%9D%BC%EC%B0%A8)
+23. [26일차 - 정규 표현식](https://github.com/iam-jjintta/python-tutorial/wiki/2.23.-%EB%82%B4%EC%9A%A9%EC%A0%95%EB%A6%AC:-26%EC%9D%BC%EC%B0%A8)
 
 ## [3. 파이썬 가상 환경과 패키지 설치 및 배포하기](https://github.com/iam-jjintta/python-tutorial/wiki/3.-%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EA%B0%80%EC%83%81-%ED%99%98%EA%B2%BD%EA%B3%BC-%ED%8C%A8%ED%82%A4%EC%A7%80-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
 
